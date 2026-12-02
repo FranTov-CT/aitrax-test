@@ -1,6 +1,5 @@
 class Stack<T> {
   private items: T[] = [];
-
   push(item: T): void {
     this.items.push(item);
   }
