@@ -1,0 +1,15 @@
+const squareSide = 5;
+const rectangleWidth = 7;
+const rectangleHeight = 3;
+const circleRadius = 4;
+const squareArea = squareSide ** 2;
+const squarePerimeter = squareSide * 4;
+const rectangleArea = rectangleWidth * rectangleHeight;
+const rectanglePerimeter = 2 * (rectangleWidth + rectangleHeight);
+const circleArea = Math.PI * circleRadius ** 2;
+const circleCircumference = 2 * Math.PI * circleRadius;
+console.log('Square area:', squareArea);
+console.log('Square perimeter:', squarePerimeter);
+console.log('Rectangle area:', rectangleArea);
+console.log('Rectangle perimeter:', rectanglePerimeter);
+console.log('Circle:', circleArea, circleCircumference);

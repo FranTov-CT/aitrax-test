@@ -1,0 +1,15 @@
+const words = ['river', 'mountain', 'forest', 'sky'];
+const uppercase = words.map(word => word.toUpperCase());
+const lengths = words.map(word => word.length);
+const longWords = words.filter(word => word.length > 5);
+const sorted = [...words].sort();
+const sentence = words.join(' ');
+const reversed = words.map(word => [...word].reverse().join(''));
+const longest = words.reduce((a, b) => a.length >= b.length ? a : b);
+console.log('Words:', words);
+console.log('Uppercase:', uppercase);
+console.log('Lengths:', lengths);
+console.log('Long words:', longWords);
+console.log('Sorted:', sorted);
+console.log('Sentence:', sentence);
+console.log('Reversed:', reversed, 'Longest:', longest);

@@ -1,0 +1,15 @@
+const colors = ['red', 'blue', 'green', 'yellow'];
+const favorite = colors[1];
+const first = colors[0];
+const last = colors[colors.length - 1];
+const alphabetical = [...colors].sort();
+const shortColors = colors.filter(color => color.length <= 4);
+const labels = colors.map((color, index) => `${index + 1}: ${color}`);
+const hasGreen = colors.includes('green');
+console.log('Colors:', colors);
+console.log('Favorite:', favorite);
+console.log('First:', first);
+console.log('Last:', last);
+console.log('Alphabetical:', alphabetical);
+console.log('Short colors:', shortColors);
+console.log('Labels:', labels, 'Has green:', hasGreen);

@@ -1,0 +1,15 @@
+const seconds = 7384;
+const hours = Math.floor(seconds / 3600);
+const remainingSeconds = seconds % 3600;
+const minutes = Math.floor(remainingSeconds / 60);
+const remainder = remainingSeconds % 60;
+const paddedHours = String(hours).padStart(2, '0');
+const paddedMinutes = String(minutes).padStart(2, '0');
+const paddedSeconds = String(remainder).padStart(2, '0');
+const formatted = `${paddedHours}:${paddedMinutes}:${paddedSeconds}`;
+const totalMinutes = seconds / 60;
+console.log('Total seconds:', seconds);
+console.log('Hours:', hours);
+console.log('Minutes:', minutes);
+console.log('Seconds:', remainder);
+console.log('Formatted:', formatted, 'Total minutes:', totalMinutes);

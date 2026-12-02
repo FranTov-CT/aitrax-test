@@ -1,0 +1,15 @@
+const numbers = [3, 8, 1, 6, 4];
+const sum = numbers.reduce((total, number) => total + number, 0);
+const average = sum / numbers.length;
+const sorted = [...numbers].sort((a, b) => a - b);
+const minimum = sorted[0];
+const maximum = sorted[sorted.length - 1];
+const doubled = numbers.map(number => number * 2);
+const even = numbers.filter(number => number % 2 === 0);
+console.log('Numbers:', numbers);
+console.log('Sum:', sum);
+console.log('Average:', average);
+console.log('Minimum:', minimum);
+console.log('Maximum:', maximum);
+console.log('Doubled:', doubled);
+console.log('Even:', even);
