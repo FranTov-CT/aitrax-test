@@ -1,3 +1,10 @@
+# atigravity2/file1.txt - Sample Text File Overview
+This file contains a collection of short Spanish descriptive sentences used as sample text data.
+It serves as a lightweight fixture for testing text inspection, reading, and file-editing workflows.
+Each existing line represents an independent narrative sentence for verifying line-by-line modifications.
+Contributors and automated tools can use this file to validate diff generation and content preservation.
+It is paired with sibling sample files in the atigravity2 directory for comparative QA checks.
+No executable code or runtime configuration is stored here; all entries below are plain text examples.
 La niebla matinal cubre suavemente las colinas verdes del norte lejano.
 Un reloj de bolsillo dorado descansa sobre el mapa antiguo de la mesa.
 Tres veleros cruzan la bahía tranquila antes del primer rayo solar.
